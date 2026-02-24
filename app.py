@@ -5,9 +5,9 @@ import mysql.connector
 app = Flask(__name__)
 
 db = mysql.connector.connect(
-    host="localhost",
-    user="root",
-    password="Asad@1234",
+    host="asad-database.c3oc42g2agem.ap-south-1.rds.amazonaws.com",
+    user="admin",
+    password="Asad2907",
     database="blood_bank"
 )
 
