@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LifeSaver Blood Bank</title>
+<link rel="icon" href="/static/favicon.ico">
+<style>
+body {margin:0;font-family:Arial;background:url('https://images.unsplash.com/photo-1581595219315-a187dd40c322') center/cover no-repeat;color:white;}
+.overlay {background: rgba(0,0,0,0.6);height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;animation: fadeIn 2s ease-in;}
+img.logo { width:120px; margin-bottom:10px; animation: slideDown 1s ease-out; }
+h1 { font-size:48px; margin:10px; }
+.btn {padding:14px 28px;margin:10px;background:#e63946;color:white;text-decoration:none;border-radius:6px;transition:0.3s;}
+.btn:hover { background:#c1121f; transform:scale(1.05); }
+footer { position:absolute; bottom:15px; font-size:14px; }
+@keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
+@keyframes slideDown { from{transform:translateY(-50px);opacity:0;} to{transform:translateY(0);opacity:1;} }
+</style>
+</head>
+<body>
+<div class="overlay">
+    <img src="/static/logo.png" class="logo">
+    <h1>LifeSaver Blood Bank</h1>
+    <p>Donate Blood • Save Lives • Be a Hero</p>
+    <div>
+        <a href="/register" class="btn">Become a Donor</a>
+        <a href="/request" class="btn">Request Blood</a>
+    </div>
+    <footer>
+        📞 Toll Free: 1800-123-RED | 📧 support@lifesaver.org | 24×7 Help
+    </footer>
+</div>
+</body>
+</html>

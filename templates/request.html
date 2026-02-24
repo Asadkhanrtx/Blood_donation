@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Request Blood</title>
+<link rel="icon" href="/static/favicon.ico">
+<style>
+body{font-family:Arial;background:linear-gradient(to right,#457b9d,#90dbf4);display:flex;justify-content:center;align-items:center;height:100vh;margin:0;}
+.card{background:white;padding:30px;border-radius:10px;width:350px;text-align:center;animation:fadeIn 1s ease;}
+input,select{width:100%;padding:10px;margin:8px 0;border-radius:6px;border:1px solid #ccc;}
+button{width:100%;padding:12px;background:#457b9d;color:white;border:none;border-radius:6px;cursor:pointer;transition:0.3s;}
+button:hover{background:#1d3557;transform:scale(1.05);}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>Request Blood 🩸</h2>
+<form action="/save_request" method="POST">
+<input type="text" name="patient_name" placeholder="Patient Name" required>
+<select name="blood_group" required>
+<option value="">Blood Group Needed</option>
+<option>A+</option><option>B+</option><option>O+</option><option>AB+</option>
+<option>A-</option><option>B-</option><option>O-</option><option>AB-</option>
+</select>
+<input type="text" name="phone" placeholder="Contact Number">
+<input type="text" name="hospital" placeholder="Hospital Name">
+<input type="text" name="city" placeholder="City">
+<button type="submit">Submit Request</button>
+</form>
+</div>
+</body>
+</html>

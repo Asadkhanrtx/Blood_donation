@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Donor Registration</title>
+<link rel="icon" href="/static/favicon.ico">
+<style>
+body{font-family:Arial;background:linear-gradient(to right,#e63946,#ff6b6b);display:flex;justify-content:center;align-items:center;height:100vh;margin:0;}
+.card{background:white;padding:30px;border-radius:10px;width:350px;text-align:center;animation:fadeIn 1s ease;}
+input,select{width:100%;padding:10px;margin:8px 0;border-radius:6px;border:1px solid #ccc;}
+button{width:100%;padding:12px;background:#e63946;color:white;border:none;border-radius:6px;cursor:pointer;transition:0.3s;}
+button:hover{background:#c1121f;transform:scale(1.05);}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>Become a Donor ❤️</h2>
+<form action="/save" method="POST">
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="number" name="age" placeholder="Age" required>
+<select name="blood_group" required>
+<option value="">Blood Group</option>
+<option>A+</option><option>B+</option><option>O+</option><option>AB+</option>
+<option>A-</option><option>B-</option><option>O-</option><option>AB-</option>
+</select>
+<input type="text" name="phone" placeholder="Phone">
+<input type="text" name="city" placeholder="City">
+<button type="submit">Submit</button>
+</form>
+</div>
+</body>
+</html>
